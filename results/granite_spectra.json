@@ -1,0 +1,32 @@
+{
+ "L0": {
+  "eff_rank": 391.5,
+  "eff_rank_normalized": 0.382,
+  "whitened_eff_rank": 6.0,
+  "whitened_rank_95": 76.3
+ },
+ "L5": {
+  "eff_rank": 551.1,
+  "eff_rank_normalized": 0.538,
+  "whitened_eff_rank": 127.6,
+  "whitened_rank_95": 394.3
+ },
+ "L11": {
+  "eff_rank": 517.5,
+  "eff_rank_normalized": 0.505,
+  "whitened_eff_rank": 43.4,
+  "whitened_rank_95": 319.7
+ },
+ "L17": {
+  "eff_rank": 497.4,
+  "eff_rank_normalized": 0.486,
+  "whitened_eff_rank": 31.0,
+  "whitened_rank_95": 270.1
+ },
+ "L23": {
+  "eff_rank": 488.9,
+  "eff_rank_normalized": 0.477,
+  "whitened_eff_rank": 30.4,
+  "whitened_rank_95": 244.5
+ }
+}

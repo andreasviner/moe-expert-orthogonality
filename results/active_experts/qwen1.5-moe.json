@@ -1,0 +1,126 @@
+{
+ "timestamp": "2026-12-29T23:40:43.136395+00:00",
+ "model_key": "qwen15_14b",
+ "model_id": "Qwen/Qwen1.5-MoE-A2.7B",
+ "label": "Qwen1.5-MoE-A2.7B (14.3B, 60E+shared top-4, d=2048, d_ff=1408)",
+ "arch": "qwen2_moe",
+ "has_shared_expert": true,
+ "norm_topk_prob": false,
+ "k_orig": 4,
+ "eval_chunks": "16 x 256 WT2 test",
+ "rho_cos_mean": 0.0304,
+ "rho_dot_mean": 0.0311,
+ "mean_Sk_sum": 0.3711,
+ "rho_dot_per_layer": {
+  "0": 0.0591,
+  "1": 0.05075,
+  "2": 0.03658,
+  "3": 0.03149,
+  "4": 0.03149,
+  "5": 0.031,
+  "6": 0.02928,
+  "7": 0.03854,
+  "8": 0.03,
+  "9": 0.02565,
+  "10": 0.02642,
+  "11": 0.02953,
+  "12": 0.03646,
+  "13": 0.03551,
+  "14": 0.03672,
+  "15": 0.03695,
+  "16": 0.036,
+  "17": 0.02711,
+  "18": 0.01952,
+  "19": 0.01192,
+  "20": 0.00986,
+  "21": 0.0129,
+  "22": 0.01757,
+  "23": 0.04595
+ },
+ "baseline_ppl": 12.0403,
+ "results_by_k": {
+  "3": {
+   "renorm_raw": {
+    "wt2_ppl": 12.3469,
+    "kl_vs_base": 0.03536,
+    "top1_agree": 0.9059
+   },
+   "ebing_l1_token": {
+    "wt2_ppl": 12.1126,
+    "kl_vs_base": 0.02701,
+    "top1_agree": 0.9179
+   },
+   "ours_l2_token": {
+    "wt2_ppl": 12.141,
+    "kl_vs_base": 0.0278,
+    "top1_agree": 0.9191
+   },
+   "ours_l2_corr_token": {
+    "wt2_ppl": 12.1531,
+    "kl_vs_base": 0.0282,
+    "top1_agree": 0.9172
+   },
+   "mmse_corr_token": {
+    "wt2_ppl": 12.106,
+    "kl_vs_base": 0.02714,
+    "top1_agree": 0.9191
+   }
+  },
+  "2": {
+   "renorm_raw": {
+    "wt2_ppl": 13.5258,
+    "kl_vs_base": 0.15828,
+    "top1_agree": 0.8025
+   },
+   "ebing_l1_token": {
+    "wt2_ppl": 12.6498,
+    "kl_vs_base": 0.09644,
+    "top1_agree": 0.8478
+   },
+   "ours_l2_token": {
+    "wt2_ppl": 12.7308,
+    "kl_vs_base": 0.09814,
+    "top1_agree": 0.85
+   },
+   "ours_l2_corr_token": {
+    "wt2_ppl": 12.7181,
+    "kl_vs_base": 0.10151,
+    "top1_agree": 0.8446
+   },
+   "mmse_corr_token": {
+    "wt2_ppl": 12.6419,
+    "kl_vs_base": 0.09551,
+    "top1_agree": 0.8515
+   }
+  },
+  "1": {
+   "renorm_raw": {
+    "wt2_ppl": 23.8448,
+    "kl_vs_base": 0.84047,
+    "top1_agree": 0.5941
+   },
+   "ebing_l1_token": {
+    "wt2_ppl": 16.2038,
+    "kl_vs_base": 0.40488,
+    "top1_agree": 0.7086
+   },
+   "ours_l2_token": {
+    "wt2_ppl": 15.8733,
+    "kl_vs_base": 0.37701,
+    "top1_agree": 0.7262
+   },
+   "ours_l2_corr_token": {
+    "wt2_ppl": 16.0567,
+    "kl_vs_base": 0.38712,
+    "top1_agree": 0.7196
+   },
+   "mmse_corr_token": {
+    "wt2_ppl": 16.075,
+    "kl_vs_base": 0.39938,
+    "top1_agree": 0.7123
+   }
+  }
+ },
+ "peak_vram_mb": 1748.6,
+ "elapsed_sec": 392.0
+}

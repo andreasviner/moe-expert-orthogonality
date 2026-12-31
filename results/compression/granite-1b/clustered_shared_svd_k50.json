@@ -1,0 +1,22 @@
+{
+ "config": "clustered_shared_svd_k50",
+ "target_keep_ratio": 0.5,
+ "metrics": {
+  "expert_keep_ratio": 0.5,
+  "expert_saved_pct": 50.0,
+  "peak_vram_mb": 1964.64,
+  "heldout_ppl": 550.6213,
+  "kl_vs_teacher": 3.23136,
+  "top1_agree": 0.2277,
+  "top5_agree": 0.4777,
+  "knowledge_acc": 0.2917,
+  "tok_per_sec": 978.4
+ },
+ "method_meta": {
+  "num_clusters": 4,
+  "rank": 128,
+  "align_neurons": true,
+  "mean_align_cosine": 0.3476,
+  "whiten": true
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "config": "gptq_k20",
+ "target_keep_ratio": 0.2,
+ "metrics": {
+  "expert_keep_ratio": 0.2,
+  "expert_saved_pct": 80.0,
+  "peak_vram_mb": 1247.63,
+  "heldout_ppl": 16.0383,
+  "kl_vs_teacher": 0.2104,
+  "top1_agree": 0.7887,
+  "top5_agree": 0.9639,
+  "knowledge_acc": 0.8333,
+  "tok_per_sec": 126.0
+ },
+ "method_meta": {
+  "group_size": 64,
+  "damp_ratio": 0.05,
+  "hadamard_in": true,
+  "hadamard_down": true,
+  "actorder_in": false,
+  "actorder_down": false,
+  "sequential": true,
+  "bit_histogram": {
+   "3b": 463,
+   "2b": 268,
+   "4b": 37
+  },
+  "per_layer_avg_bits": [
+   2.69,
+   2.19,
+   2.31,
+   2.47,
+   2.75,
+   2.66,
+   2.62,
+   2.78,
+   2.62,
+   2.75,
+   2.75,
+   2.75,
+   2.75,
+   2.78,
+   2.78,
+   2.81,
+   2.75,
+   2.75,
+   2.81,
+   2.88,
+   2.81,
+   2.75,
+   2.75,
+   2.81
+  ]
+ }
+}

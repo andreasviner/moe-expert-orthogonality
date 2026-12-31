@@ -1,0 +1,185 @@
+{
+ "model_id": "allenai/OLMoE-1B-7B-0924",
+ "checkpoints": {
+  "step5000-tokens20B": {
+   "step": 5000,
+   "tokens_b": 20,
+   "L0": {
+    "weight_cos": 0.00782,
+    "func_nn": 0.1437,
+    "probe_30pct": {
+     "r_direct": 204,
+     "r_base": 194,
+     "mse_direct_svd": 0.0872,
+     "mse_shared_svd": 0.0907,
+     "mse_aligned_shared_svd": 0.0657,
+     "mse_whitened_direct_svd": 0.0962,
+     "mse_whitened_shared_svd": 0.0995,
+     "mse_whitened_aligned_shared_svd": 0.0995,
+     "weight_residual_before_alignment": 0.9908,
+     "weight_residual_after_alignment": 0.985
+    }
+   },
+   "L15": {
+    "weight_cos": 0.00096,
+    "func_nn": 0.4307,
+    "probe_30pct": {
+     "r_direct": 204,
+     "r_base": 194,
+     "mse_direct_svd": 0.1122,
+     "mse_shared_svd": 0.1114,
+     "mse_aligned_shared_svd": 0.11,
+     "mse_whitened_direct_svd": 0.155,
+     "mse_whitened_shared_svd": 0.1495,
+     "mse_whitened_aligned_shared_svd": 0.1456,
+     "weight_residual_before_alignment": 1.0035,
+     "weight_residual_after_alignment": 0.9942
+    }
+   }
+  },
+  "step25000-tokens104B": {
+   "step": 25000,
+   "tokens_b": 104,
+   "L0": {
+    "weight_cos": 0.00454,
+    "func_nn": 0.4289,
+    "probe_30pct": {
+     "r_direct": 204,
+     "r_base": 194,
+     "mse_direct_svd": 0.038,
+     "mse_shared_svd": 0.0415,
+     "mse_aligned_shared_svd": 0.0374,
+     "mse_whitened_direct_svd": 0.0852,
+     "mse_whitened_shared_svd": 0.0908,
+     "mse_whitened_aligned_shared_svd": 0.0915,
+     "weight_residual_before_alignment": 0.9927,
+     "weight_residual_after_alignment": 0.9808
+    }
+   },
+   "L15": {
+    "weight_cos": 0.00063,
+    "func_nn": 0.4449,
+    "probe_30pct": {
+     "r_direct": 204,
+     "r_base": 194,
+     "mse_direct_svd": 0.1462,
+     "mse_shared_svd": 0.1466,
+     "mse_aligned_shared_svd": 0.1449,
+     "mse_whitened_direct_svd": 0.1623,
+     "mse_whitened_shared_svd": 0.1618,
+     "mse_whitened_aligned_shared_svd": 0.1588,
+     "weight_residual_before_alignment": 0.9998,
+     "weight_residual_after_alignment": 0.993
+    }
+   }
+  },
+  "step100000-tokens419B": {
+   "step": 100000,
+   "tokens_b": 419,
+   "L0": {
+    "weight_cos": 0.00303,
+    "func_nn": 0.3017,
+    "probe_30pct": {
+     "r_direct": 204,
+     "r_base": 194,
+     "mse_direct_svd": 0.0549,
+     "mse_shared_svd": 0.0585,
+     "mse_aligned_shared_svd": 0.0605,
+     "mse_whitened_direct_svd": 0.0526,
+     "mse_whitened_shared_svd": 0.0541,
+     "mse_whitened_aligned_shared_svd": 0.0539,
+     "weight_residual_before_alignment": 0.9975,
+     "weight_residual_after_alignment": 0.9897
+    }
+   },
+   "L15": {
+    "weight_cos": 0.00064,
+    "func_nn": 0.5465,
+    "probe_30pct": {
+     "r_direct": 204,
+     "r_base": 194,
+     "mse_direct_svd": 0.1499,
+     "mse_shared_svd": 0.1538,
+     "mse_aligned_shared_svd": 0.1569,
+     "mse_whitened_direct_svd": 0.1321,
+     "mse_whitened_shared_svd": 0.1322,
+     "mse_whitened_aligned_shared_svd": 0.1309,
+     "weight_residual_before_alignment": 0.9982,
+     "weight_residual_after_alignment": 0.9935
+    }
+   }
+  },
+  "step400000-tokens1677B": {
+   "step": 400000,
+   "tokens_b": 1677,
+   "L0": {
+    "weight_cos": 0.00288,
+    "func_nn": 0.1291,
+    "probe_30pct": {
+     "r_direct": 204,
+     "r_base": 194,
+     "mse_direct_svd": 0.3872,
+     "mse_shared_svd": 0.3949,
+     "mse_aligned_shared_svd": 0.3914,
+     "mse_whitened_direct_svd": 0.3591,
+     "mse_whitened_shared_svd": 0.3632,
+     "mse_whitened_aligned_shared_svd": 0.3624,
+     "weight_residual_before_alignment": 0.995,
+     "weight_residual_after_alignment": 0.9917
+    }
+   },
+   "L15": {
+    "weight_cos": 0.00064,
+    "func_nn": 0.6213,
+    "probe_30pct": {
+     "r_direct": 204,
+     "r_base": 194,
+     "mse_direct_svd": 0.1556,
+     "mse_shared_svd": 0.171,
+     "mse_aligned_shared_svd": 0.2154,
+     "mse_whitened_direct_svd": 0.0479,
+     "mse_whitened_shared_svd": 0.049,
+     "mse_whitened_aligned_shared_svd": 0.0497,
+     "weight_residual_before_alignment": 0.9971,
+     "weight_residual_after_alignment": 0.9928
+    }
+   }
+  },
+  "main": {
+   "step": 1220000,
+   "tokens_b": 5117,
+   "L0": {
+    "weight_cos": 0.00357,
+    "func_nn": 0.0874,
+    "probe_30pct": {
+     "r_direct": 204,
+     "r_base": 194,
+     "mse_direct_svd": 0.5946,
+     "mse_shared_svd": 0.5997,
+     "mse_aligned_shared_svd": 0.6051,
+     "mse_whitened_direct_svd": 0.5745,
+     "mse_whitened_shared_svd": 0.5763,
+     "mse_whitened_aligned_shared_svd": 0.5735,
+     "weight_residual_before_alignment": 0.9934,
+     "weight_residual_after_alignment": 0.9905
+    }
+   },
+   "L15": {
+    "weight_cos": 0.00097,
+    "func_nn": 0.6944,
+    "probe_30pct": {
+     "r_direct": 204,
+     "r_base": 194,
+     "mse_direct_svd": 0.3129,
+     "mse_shared_svd": 0.3261,
+     "mse_aligned_shared_svd": 0.3667,
+     "mse_whitened_direct_svd": 0.1015,
+     "mse_whitened_shared_svd": 0.1032,
+     "mse_whitened_aligned_shared_svd": 0.1045,
+     "weight_residual_before_alignment": 0.9961,
+     "weight_residual_after_alignment": 0.9916
+    }
+   }
+  }
+ }
+}

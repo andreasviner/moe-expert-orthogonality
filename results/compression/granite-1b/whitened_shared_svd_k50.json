@@ -1,0 +1,31 @@
+{
+ "config": "whitened_shared_svd_k50",
+ "target_keep_ratio": 0.5,
+ "metrics": {
+  "expert_keep_ratio": 0.5,
+  "expert_saved_pct": 50.0,
+  "peak_vram_mb": 1988.75,
+  "heldout_ppl": 764.6447,
+  "kl_vs_teacher": 3.47593,
+  "top1_agree": 0.2103,
+  "top5_agree": 0.4633,
+  "knowledge_acc": 0.2917,
+  "tok_per_sec": 1015.7
+ },
+ "method_meta": {
+  "rank": 160,
+  "use_base": true,
+  "fused": false,
+  "damping": 0.01,
+  "down_damping": 0.01,
+  "iter_base": 0,
+  "use_compressed_h": true,
+  "compensate_down": false,
+  "shrink_n": 64.0,
+  "balance_factors": true,
+  "mean_gate_up_init_whitened_mse": 466.7395,
+  "mean_gate_up_final_whitened_mse": 466.7395,
+  "mean_down_init_whitened_mse": 145.7123,
+  "mean_down_final_whitened_mse": 145.7123
+ }
+}

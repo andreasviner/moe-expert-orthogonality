@@ -1,0 +1,26 @@
+{
+ "config": "interpolative_svd_3bit_k20",
+ "target_keep_ratio": 0.2,
+ "metrics": {
+  "expert_keep_ratio": 0.1985,
+  "expert_saved_pct": 80.15,
+  "peak_vram_mb": 1249.33,
+  "heldout_ppl": 21.8021,
+  "kl_vs_teacher": 0.47168,
+  "top1_agree": 0.6821,
+  "top5_agree": 0.9098,
+  "knowledge_acc": 0.75,
+  "tok_per_sec": 673.5
+ },
+ "method_meta": {
+  "group_size": 64,
+  "had_C": true,
+  "had_latent_B": true,
+  "avg_r_gu": 674.7,
+  "avg_r_down": 445.3,
+  "mean_val_mse_raw": 0.13329,
+  "mean_val_mse_final": 0.13172,
+  "init_sec": 1232.11,
+  "total_sec": 1267.67
+ }
+}

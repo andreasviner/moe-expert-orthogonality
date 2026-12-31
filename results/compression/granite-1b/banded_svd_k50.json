@@ -1,0 +1,25 @@
+{
+ "config": "banded_svd_k50",
+ "target_keep_ratio": 0.5,
+ "metrics": {
+  "expert_keep_ratio": 0.4974,
+  "expert_saved_pct": 50.26,
+  "peak_vram_mb": 1984.55,
+  "heldout_ppl": 13.8292,
+  "kl_vs_teacher": 0.04732,
+  "top1_agree": 0.8868,
+  "top5_agree": 0.9931,
+  "knowledge_acc": 0.8958,
+  "tok_per_sec": 165.3
+ },
+ "method_meta": {
+  "r_gu_total": 832,
+  "r_down_total": 512,
+  "group_size": 64,
+  "power": 0.25,
+  "num_clusters": 0,
+  "clip_mult": 5.0,
+  "mean_gu_rel_whitened_mse": 0.00337,
+  "mean_down_rel_whitened_mse": 0.00051
+ }
+}

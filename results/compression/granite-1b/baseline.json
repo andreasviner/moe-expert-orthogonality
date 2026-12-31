@@ -1,0 +1,16 @@
+{
+ "config": "baseline",
+ "target_keep_ratio": 1.0,
+ "metrics": {
+  "expert_keep_ratio": 1.0,
+  "expert_saved_pct": 0.0,
+  "peak_vram_mb": 3172.58,
+  "heldout_ppl": 13.3443,
+  "kl_vs_teacher": 0.00011,
+  "top1_agree": 0.9806,
+  "top5_agree": 1.0,
+  "knowledge_acc": 0.9167,
+  "tok_per_sec": 1925.9
+ },
+ "method_meta": {}
+}

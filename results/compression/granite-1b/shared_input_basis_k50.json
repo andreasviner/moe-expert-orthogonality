@@ -1,0 +1,23 @@
+{
+ "config": "shared_input_basis_k50",
+ "target_keep_ratio": 0.5,
+ "metrics": {
+  "expert_keep_ratio": 0.4996,
+  "expert_saved_pct": 50.04,
+  "peak_vram_mb": 1967.66,
+  "heldout_ppl": 390.3934,
+  "kl_vs_teacher": 2.88732,
+  "top1_agree": 0.2753,
+  "top5_agree": 0.5174,
+  "knowledge_acc": 0.2708,
+  "tok_per_sec": 2542.3
+ },
+ "method_meta": {
+  "avg_r_in": 429.83,
+  "avg_r_d": 257.08,
+  "comp_down": false,
+  "num_super_experts": 2,
+  "avg_var_match_gain": 1.1634,
+  "elapsed_sec": 64.89
+ }
+}

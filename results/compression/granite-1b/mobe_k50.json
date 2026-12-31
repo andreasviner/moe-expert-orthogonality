@@ -1,0 +1,30 @@
+{
+ "config": "mobe_k50",
+ "target_keep_ratio": 0.5,
+ "metrics": {
+  "expert_keep_ratio": 0.4993,
+  "expert_saved_pct": 50.07,
+  "peak_vram_mb": 1984.44,
+  "heldout_ppl": 678.468,
+  "kl_vs_teacher": 3.38736,
+  "top1_agree": 0.2346,
+  "top5_agree": 0.458,
+  "knowledge_acc": 0.2292,
+  "tok_per_sec": 990.3
+ },
+ "method_meta": {
+  "whitened": true,
+  "m_gu": 8,
+  "m_d": 4,
+  "avg_r": 407.67,
+  "share_gate_up_basis": true,
+  "per_row_alpha": false,
+  "low_rank_k_gu": 0,
+  "low_rank_k_d": 0,
+  "avg_gate_white_mse": 0.07292,
+  "avg_down_white_mse": 0.04991,
+  "avg_var_match_gain": 1.1867,
+  "num_super_experts": 2,
+  "elapsed_sec": 495.96
+ }
+}

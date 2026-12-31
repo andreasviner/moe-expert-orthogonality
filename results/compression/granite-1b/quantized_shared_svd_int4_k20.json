@@ -1,0 +1,22 @@
+{
+ "config": "quantized_shared_svd_int4_k20",
+ "target_keep_ratio": 0.2,
+ "metrics": {
+  "expert_keep_ratio": 0.2,
+  "expert_saved_pct": 80.0,
+  "peak_vram_mb": 1240.62,
+  "heldout_ppl": 209.9839,
+  "kl_vs_teacher": 2.44589,
+  "top1_agree": 0.3133,
+  "top5_agree": 0.5774,
+  "knowledge_acc": 0.2917,
+  "tok_per_sec": 423.9
+ },
+ "method_meta": {
+  "bits": 4,
+  "rank": 228,
+  "whitened": true,
+  "balance_factors": true,
+  "use_base": true
+ }
+}

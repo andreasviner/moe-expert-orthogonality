@@ -1,0 +1,118 @@
+{
+ "timestamp": "2026-12-29T21:43:26.870017+00:00",
+ "model_key": "olmoe_7b",
+ "model_id": "allenai/OLMoE-1B-7B-0924",
+ "label": "OLMoE-1B-7B (6.9B, 64E top-8, d=2048, d_ff=1024)",
+ "arch": "olmoe",
+ "has_shared_expert": false,
+ "norm_topk_prob": false,
+ "k_orig": 8,
+ "eval_chunks": "16 x 256 WT2 test",
+ "rho_cos_mean": 0.05684,
+ "rho_dot_mean": 0.05282,
+ "mean_Sk_sum": 0.4083,
+ "rho_dot_per_layer": {
+  "0": 0.08741,
+  "1": 0.04507,
+  "2": 0.03616,
+  "3": 0.03336,
+  "4": 0.03274,
+  "5": 0.03538,
+  "6": 0.02988,
+  "7": 0.03527,
+  "8": 0.03347,
+  "9": 0.03941,
+  "10": 0.03389,
+  "11": 0.02872,
+  "12": 0.03431,
+  "13": 0.0306,
+  "14": 0.06655,
+  "15": 0.24283
+ },
+ "baseline_ppl": 17.4588,
+ "results_by_k": {
+  "6": {
+   "renorm_raw": {
+    "wt2_ppl": 18.3514,
+    "kl_vs_base": 0.05129,
+    "top1_agree": 0.8728
+   },
+   "ebing_l1_token": {
+    "wt2_ppl": 18.1146,
+    "kl_vs_base": 0.04331,
+    "top1_agree": 0.887
+   },
+   "ours_l2_token": {
+    "wt2_ppl": 18.0708,
+    "kl_vs_base": 0.04166,
+    "top1_agree": 0.8858
+   },
+   "ours_l2_corr_token": {
+    "wt2_ppl": 18.1688,
+    "kl_vs_base": 0.04256,
+    "top1_agree": 0.885
+   },
+   "mmse_corr_token": {
+    "wt2_ppl": 18.135,
+    "kl_vs_base": 0.04193,
+    "top1_agree": 0.8875
+   }
+  },
+  "4": {
+   "renorm_raw": {
+    "wt2_ppl": 24.008,
+    "kl_vs_base": 0.30839,
+    "top1_agree": 0.7088
+   },
+   "ebing_l1_token": {
+    "wt2_ppl": 21.4433,
+    "kl_vs_base": 0.21593,
+    "top1_agree": 0.7672
+   },
+   "ours_l2_token": {
+    "wt2_ppl": 21.2138,
+    "kl_vs_base": 0.20342,
+    "top1_agree": 0.7613
+   },
+   "ours_l2_corr_token": {
+    "wt2_ppl": 21.7475,
+    "kl_vs_base": 0.21602,
+    "top1_agree": 0.7463
+   },
+   "mmse_corr_token": {
+    "wt2_ppl": 21.5106,
+    "kl_vs_base": 0.20508,
+    "top1_agree": 0.7551
+   }
+  },
+  "2": {
+   "renorm_raw": {
+    "wt2_ppl": 123.211,
+    "kl_vs_base": 1.87337,
+    "top1_agree": 0.3431
+   },
+   "ebing_l1_token": {
+    "wt2_ppl": 49.0537,
+    "kl_vs_base": 1.02102,
+    "top1_agree": 0.5507
+   },
+   "ours_l2_token": {
+    "wt2_ppl": 46.0327,
+    "kl_vs_base": 0.92517,
+    "top1_agree": 0.5426
+   },
+   "ours_l2_corr_token": {
+    "wt2_ppl": 47.8664,
+    "kl_vs_base": 0.98096,
+    "top1_agree": 0.5064
+   },
+   "mmse_corr_token": {
+    "wt2_ppl": 46.0626,
+    "kl_vs_base": 0.94164,
+    "top1_agree": 0.5434
+   }
+  }
+ },
+ "peak_vram_mb": 1312.6,
+ "elapsed_sec": 248.4
+}

@@ -1,0 +1,25 @@
+{
+ "config": "interpolative_svd_int8_k50",
+ "target_keep_ratio": 0.5,
+ "metrics": {
+  "expert_keep_ratio": 0.4826,
+  "expert_saved_pct": 51.74,
+  "peak_vram_mb": 1931.6,
+  "heldout_ppl": 14.3251,
+  "kl_vs_teacher": 0.07859,
+  "top1_agree": 0.8478,
+  "top5_agree": 0.9911,
+  "knowledge_acc": 0.9167,
+  "tok_per_sec": 1214.9
+ },
+ "method_meta": {
+  "bits_gu": 8,
+  "bits_d": 8,
+  "group_size": 64,
+  "avg_r_gu": 634.67,
+  "avg_r_d": 512.0,
+  "num_super_experts": 2,
+  "avg_var_match_gain": 1.0094,
+  "elapsed_sec": 319.4
+ }
+}

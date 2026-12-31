@@ -1,0 +1,19 @@
+{
+ "config": "shared_svd_k50",
+ "target_keep_ratio": 0.5,
+ "metrics": {
+  "expert_keep_ratio": 0.5,
+  "expert_saved_pct": 50.0,
+  "peak_vram_mb": 1988.75,
+  "heldout_ppl": 3068.6049,
+  "kl_vs_teacher": 4.91147,
+  "top1_agree": 0.1227,
+  "top5_agree": 0.3271,
+  "knowledge_acc": 0.2917,
+  "tok_per_sec": 1035.0
+ },
+ "method_meta": {
+  "rank": 160,
+  "fused": false
+ }
+}

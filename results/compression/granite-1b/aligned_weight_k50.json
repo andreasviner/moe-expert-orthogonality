@@ -1,0 +1,21 @@
+{
+ "config": "aligned_weight_k50",
+ "target_keep_ratio": 0.5,
+ "metrics": {
+  "expert_keep_ratio": 0.5,
+  "expert_saved_pct": 50.0,
+  "peak_vram_mb": 1988.75,
+  "heldout_ppl": 1719.2351,
+  "kl_vs_teacher": 4.46763,
+  "top1_agree": 0.1358,
+  "top5_agree": 0.351,
+  "knowledge_acc": 0.25,
+  "tok_per_sec": 960.2
+ },
+ "method_meta": {
+  "whitened": false,
+  "whiten_down": false,
+  "num_iters": 3,
+  "rank": 160
+ }
+}

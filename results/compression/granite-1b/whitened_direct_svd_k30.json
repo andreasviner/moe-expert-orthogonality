@@ -1,0 +1,31 @@
+{
+ "config": "whitened_direct_svd_k30",
+ "target_keep_ratio": 0.3,
+ "metrics": {
+  "expert_keep_ratio": 0.2988,
+  "expert_saved_pct": 70.12,
+  "peak_vram_mb": 1494.88,
+  "heldout_ppl": 10125.0431,
+  "kl_vs_teacher": 5.58435,
+  "top1_agree": 0.122,
+  "top5_agree": 0.3146,
+  "knowledge_acc": 0.3125,
+  "tok_per_sec": 518.5
+ },
+ "method_meta": {
+  "rank": 102,
+  "use_base": false,
+  "fused": false,
+  "damping": 0.01,
+  "down_damping": 0.01,
+  "iter_base": 0,
+  "use_compressed_h": true,
+  "compensate_down": false,
+  "shrink_n": 64.0,
+  "balance_factors": true,
+  "mean_gate_up_init_whitened_mse": 767.9201,
+  "mean_gate_up_final_whitened_mse": 767.9201,
+  "mean_down_init_whitened_mse": 212.2386,
+  "mean_down_final_whitened_mse": 212.2386
+ }
+}

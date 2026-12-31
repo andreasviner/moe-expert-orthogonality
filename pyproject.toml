@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moe-ortho"
+version = "1.0.0"
+description = "Expert orthogonality in pretrained Mixture-of-Experts models: geometry, compression, and active-expert pruning"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Andreas Lindeman" }]
+dependencies = [
+    "torch>=2.6",
+    "transformers>=5.0",
+    "datasets>=3.0",
+    "huggingface_hub",
+    "safetensors",
+    "accelerate",
+    "numpy",
+    "scipy",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+test = ["pytest"]
+figures = ["matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["moe_ortho*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E741", "E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

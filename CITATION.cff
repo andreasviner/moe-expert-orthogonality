@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+type: software
+title: "Expert Orthogonality in Pretrained Mixture-of-Experts Models"
+version: "1.0.0"
+date-released: "2026-12-31"
+repository-code: "https://github.com/andreasviner/moe-expert-orthogonality"
+license-url: "https://github.com/andreasviner/moe-expert-orthogonality/blob/main/LICENSE"
+authors:
+  - family-names: Lindeman
+    given-names: Andreas
+    orcid: "https://orcid.org/0009-0007-1594-2200"
+preferred-citation:
+  type: article
+  title: "Expert Orthogonality in Pretrained Mixture-of-Experts Models: Implications for Shared-Base Compression and Active-Expert Pruning"
+  authors:
+    - family-names: Lindeman
+      given-names: Andreas
+      orcid: "https://orcid.org/0009-0007-1594-2200"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25839594"

@@ -1,0 +1,21 @@
+{
+ "config": "procrustes_k50",
+ "target_keep_ratio": 0.5,
+ "metrics": {
+  "expert_keep_ratio": 0.5,
+  "expert_saved_pct": 50.0,
+  "peak_vram_mb": 1988.75,
+  "heldout_ppl": 9300882.35,
+  "kl_vs_teacher": 12.89585,
+  "top1_agree": 0.0052,
+  "top5_agree": 0.021,
+  "knowledge_acc": 0.1875,
+  "tok_per_sec": 932.0
+ },
+ "method_meta": {
+  "whitened": false,
+  "whiten_down": false,
+  "num_iters": 2,
+  "rank": 160
+ }
+}
